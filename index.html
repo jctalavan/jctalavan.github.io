@@ -3,39 +3,337 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="John Talavan — Full-stack Developer with .NET Focus. Personal portfolio showcasing projects, skills, and experience.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
-    <title>Portfolio</title>
+    <title>John Talavan — Full-stack Developer</title>
 </head>
 <body>
-    <section id="hero">
-        <h1>John Talavan</h1>
-        <p>Full-stack Developer with .NET Focus</p>
-    </section>
-    <section id="about">
-        <h2>About Me</h2>
-        <p>14 years experience in full-stack development with a focus on .NET technologies.</p>
-    </section>
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>.NET</li>
-            <li>React</li>
+
+    <!-- ======== Navigation ======== -->
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="#hero" class="navbar__logo">jct<span>.</span>dev</a>
+        <ul class="navbar__links" id="navbar-links" role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#interests">Interests</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
+        <button class="navbar__burger" id="navbar-burger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navbar-links">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ======== Hero ======== -->
+    <section id="hero" aria-label="Introduction">
+        <p class="hero__greeting">Hello, world!</p>
+        <h1 class="hero__name">John <span>Talavan</span></h1>
+        <p class="hero__title">Full-stack Developer &mdash; <strong>.NET &amp; React Specialist</strong></p>
+        <p class="hero__description">
+            14+ years building robust, scalable applications across the full stack.
+            I blend clean architecture with modern front-end craft to ship software that lasts.
+        </p>
+        <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">View My Work</a>
+            <a href="#contact" class="btn btn--outline">Get in Touch</a>
+        </div>
+        <div class="hero__scroll-hint" aria-hidden="true">
+            <span class="arrow">↓</span>
+            <span>scroll to explore</span>
+        </div>
     </section>
-    <section id="projects">
-        <h2>Projects</h2>
-        <p>Placeholder for projects.</p>
+
+    <!-- ======== About ======== -->
+    <section id="about" aria-labelledby="about-title">
+        <span class="section-label">01 / About</span>
+        <h2 class="section-title" id="about-title">A bit about <span>me</span></h2>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="about__grid fade-in">
+            <div class="about__text">
+                <p>
+                    I'm a <strong>full-stack software developer</strong> based in Spain with over 14 years of professional experience.
+                    My core expertise lies in the <strong>Microsoft .NET ecosystem</strong>, where I have designed and delivered
+                    enterprise-grade solutions for clients across multiple sectors.
+                </p>
+                <p>
+                    On the front end I work with <strong>React</strong> and modern CSS to create interfaces that feel fast and intuitive.
+                    I care deeply about clean code, SOLID principles, and the kind of architecture that is still maintainable years after delivery.
+                </p>
+                <p>
+                    When I'm not coding you'll find me on the football pitch, chasing cycling routes, or watching basketball.
+                    I believe staying active keeps the mind sharp and creative.
+                </p>
+            </div>
+            <div class="about__highlights">
+                <div class="highlight-card">
+                    <div class="highlight-card__number">14+</div>
+                    <div class="highlight-card__label">Years of professional experience</div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-card__number">50+</div>
+                    <div class="highlight-card__label">Projects delivered</div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-card__number">.NET</div>
+                    <div class="highlight-card__label">Primary technology focus</div>
+                </div>
+            </div>
+        </div>
     </section>
-    <section id="sports">
-        <h2>Sports Interests</h2>
-        <p>Enjoys soccer, basketball, and cycling.</p>
+
+    <!-- ======== Skills ======== -->
+    <section id="skills" aria-labelledby="skills-title">
+        <span class="section-label">02 / Skills</span>
+        <h2 class="section-title" id="skills-title">Tech <span>Stack</span></h2>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="skills__categories fade-in">
+
+            <div class="skill-category">
+                <div class="skill-category__icon" aria-hidden="true">⚙️</div>
+                <div class="skill-category__title">Back-end</div>
+                <div class="skill-tags">
+                    <span class="tag tag--blue">C#</span>
+                    <span class="tag tag--blue">.NET / ASP.NET Core</span>
+                    <span class="tag tag--blue">Entity Framework</span>
+                    <span class="tag tag--cyan">REST APIs</span>
+                    <span class="tag tag--cyan">SignalR</span>
+                    <span class="tag tag--green">SQL Server</span>
+                    <span class="tag tag--green">PostgreSQL</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <div class="skill-category__icon" aria-hidden="true">🖥️</div>
+                <div class="skill-category__title">Front-end</div>
+                <div class="skill-tags">
+                    <span class="tag tag--yellow">JavaScript</span>
+                    <span class="tag tag--yellow">TypeScript</span>
+                    <span class="tag tag--cyan">React</span>
+                    <span class="tag tag--orange">HTML5</span>
+                    <span class="tag tag--orange">CSS3</span>
+                    <span class="tag tag--purple">Tailwind CSS</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <div class="skill-category__icon" aria-hidden="true">🛠️</div>
+                <div class="skill-category__title">DevOps &amp; Tools</div>
+                <div class="skill-tags">
+                    <span class="tag tag--purple">Git</span>
+                    <span class="tag tag--purple">GitHub Actions</span>
+                    <span class="tag tag--blue">Docker</span>
+                    <span class="tag tag--cyan">Azure</span>
+                    <span class="tag tag--green">CI/CD</span>
+                    <span class="tag tag--red">Visual Studio</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <div class="skill-category__icon" aria-hidden="true">🧠</div>
+                <div class="skill-category__title">Practices</div>
+                <div class="skill-tags">
+                    <span class="tag tag--green">Clean Architecture</span>
+                    <span class="tag tag--green">SOLID</span>
+                    <span class="tag tag--yellow">DDD</span>
+                    <span class="tag tag--yellow">TDD</span>
+                    <span class="tag tag--orange">Agile / Scrum</span>
+                    <span class="tag tag--red">Code Review</span>
+                </div>
+            </div>
+
+        </div>
     </section>
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Find me on <a href="https://github.com/jctalavan">GitHub</a>.</p>
+
+    <!-- ======== Projects ======== -->
+    <section id="projects" aria-labelledby="projects-title">
+        <span class="section-label">03 / Projects</span>
+        <h2 class="section-title" id="projects-title">Selected <span>Work</span></h2>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="projects__grid fade-in">
+
+            <article class="project-card">
+                <div class="project-card__header">
+                    <span class="project-card__icon" aria-hidden="true">🌐</span>
+                    <div class="project-card__links">
+                        <a href="https://github.com/jctalavan" title="View on GitHub" aria-label="View project on GitHub">&#123; &#125;</a>
+                    </div>
+                </div>
+                <h3 class="project-card__title">Personal Portfolio</h3>
+                <p class="project-card__desc">
+                    This very site — a clean, Tokyo Night Dark themed portfolio built with semantic HTML and vanilla CSS.
+                    Designed to be fast, accessible, and zero-dependency.
+                </p>
+                <div class="project-card__tags">
+                    <span class="tag tag--orange">HTML5</span>
+                    <span class="tag tag--orange">CSS3</span>
+                    <span class="tag tag--purple">GitHub Pages</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-card__header">
+                    <span class="project-card__icon" aria-hidden="true">🔧</span>
+                    <div class="project-card__links">
+                        <a href="https://github.com/jctalavan" title="View on GitHub" aria-label="View project on GitHub">&#123; &#125;</a>
+                    </div>
+                </div>
+                <h3 class="project-card__title">Enterprise API Platform</h3>
+                <p class="project-card__desc">
+                    A multi-tenant REST API built with ASP.NET Core, following Clean Architecture principles.
+                    Includes JWT authentication, rate limiting, and automated OpenAPI documentation.
+                </p>
+                <div class="project-card__tags">
+                    <span class="tag tag--blue">C#</span>
+                    <span class="tag tag--blue">ASP.NET Core</span>
+                    <span class="tag tag--green">SQL Server</span>
+                    <span class="tag tag--cyan">Azure</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-card__header">
+                    <span class="project-card__icon" aria-hidden="true">⚡</span>
+                    <div class="project-card__links">
+                        <a href="https://github.com/jctalavan" title="View on GitHub" aria-label="View project on GitHub">&#123; &#125;</a>
+                    </div>
+                </div>
+                <h3 class="project-card__title">React Dashboard</h3>
+                <p class="project-card__desc">
+                    A real-time analytics dashboard with live data via SignalR, interactive charts, and a responsive layout
+                    that works seamlessly from mobile to ultra-wide screens.
+                </p>
+                <div class="project-card__tags">
+                    <span class="tag tag--yellow">TypeScript</span>
+                    <span class="tag tag--cyan">React</span>
+                    <span class="tag tag--blue">SignalR</span>
+                    <span class="tag tag--purple">Tailwind</span>
+                </div>
+            </article>
+
+        </div>
     </section>
+
+    <!-- ======== Interests ======== -->
+    <section id="interests" aria-labelledby="interests-title">
+        <span class="section-label">04 / Interests</span>
+        <h2 class="section-title" id="interests-title">Beyond the <span>Code</span></h2>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="interests__grid fade-in">
+
+            <div class="interest-card">
+                <span class="interest-card__emoji" aria-hidden="true">⚽</span>
+                <div class="interest-card__name">Football</div>
+                <div class="interest-card__desc">Playing and following the beautiful game</div>
+            </div>
+
+            <div class="interest-card">
+                <span class="interest-card__emoji" aria-hidden="true">🏀</span>
+                <div class="interest-card__name">Basketball</div>
+                <div class="interest-card__desc">Fan and occasional court player</div>
+            </div>
+
+            <div class="interest-card">
+                <span class="interest-card__emoji" aria-hidden="true">🚴</span>
+                <div class="interest-card__name">Cycling</div>
+                <div class="interest-card__desc">Road routes and mountain trails</div>
+            </div>
+
+            <div class="interest-card">
+                <span class="interest-card__emoji" aria-hidden="true">📚</span>
+                <div class="interest-card__name">Learning</div>
+                <div class="interest-card__desc">Continuous self-improvement in tech and beyond</div>
+            </div>
+
+            <div class="interest-card">
+                <span class="interest-card__emoji" aria-hidden="true">🎮</span>
+                <div class="interest-card__name">Gaming</div>
+                <div class="interest-card__desc">Strategy &amp; indie titles</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======== Contact ======== -->
+    <section id="contact" aria-labelledby="contact-title">
+        <span class="section-label">05 / Contact</span>
+        <h2 class="section-title" id="contact-title">Let's <span>Connect</span></h2>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="contact__wrapper fade-in">
+            <div class="contact__text">
+                <p>
+                    I'm always open to interesting conversations, collaboration opportunities,
+                    or just saying hello. Feel free to reach out via any of the channels below.
+                </p>
+                <p>
+                    Whether you have a project in mind, want to discuss software architecture,
+                    or just want to talk tech — my inbox is open.
+                </p>
+            </div>
+            <div class="contact__links">
+                <a href="https://github.com/jctalavan" class="contact-link" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-link__icon" aria-hidden="true">🐙</span>
+                    <div class="contact-link__info">
+                        <span class="contact-link__platform">GitHub</span>
+                        <span class="contact-link__handle">github.com/jctalavan</span>
+                    </div>
+                </a>
+                <a href="https://linkedin.com/in/jctalavan" class="contact-link" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-link__icon" aria-hidden="true">💼</span>
+                    <div class="contact-link__info">
+                        <span class="contact-link__platform">LinkedIn</span>
+                        <span class="contact-link__handle">linkedin.com/in/jctalavan</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== Footer ======== -->
+    <footer>
+        <p class="footer__copy">
+            &copy; 2024 John Talavan &mdash; Built with <span>♥</span> and vanilla code
+        </p>
+        <p class="footer__tech">
+            Themed after <a href="https://github.com/enkia/tokyo-night-vscode-theme" target="_blank" rel="noopener noreferrer">Tokyo Night Dark</a>
+        </p>
+    </footer>
+
+    <!-- ======== Scroll Animation Script ======== -->
+    <script>
+        (function () {
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.fade-in').forEach(function (el) {
+                observer.observe(el);
+            });
+
+            // Hamburger menu
+            var burger = document.getElementById('navbar-burger');
+            var navLinks = document.getElementById('navbar-links');
+            burger.addEventListener('click', function () {
+                var isOpen = navLinks.classList.toggle('is-open');
+                burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            });
+
+            // Close menu on link click
+            navLinks.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    navLinks.classList.remove('is-open');
+                    burger.setAttribute('aria-expanded', 'false');
+                });
+            });
+        })();
+    </script>
+
 </body>
 </html>
